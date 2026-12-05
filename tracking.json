@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-05T10:19:43.641Z",
+  "lastRun": "2026-12-05T18:50:08.603Z",
   "clanName": "DDD9",
   "memberCount": 2,
   "members": {
@@ -26167,8 +26167,8 @@
     "1523478245": {
       "firstSeen": "2026-10-28T13:53:04.463Z",
       "lastActiveTs": "2026-10-28T13:53:04.463Z",
-      "totalTrackedMinutes": 1300,
-      "totalInactiveMinutes": 1300,
+      "totalTrackedMinutes": 1310,
+      "totalInactiveMinutes": 1310,
       "currentStreakMinutes": 0,
       "bestStreakMinutes": 0,
       "samples": [
@@ -26691,6 +26691,10 @@
         {
           "ts": "2026-12-05T10:19:43.641Z",
           "donated": 0
+        },
+        {
+          "ts": "2026-12-05T18:50:08.603Z",
+          "donated": 0
         }
       ],
       "deltas": {
@@ -26700,7 +26704,7 @@
         "d12h": 0
       },
       "donated": 0,
-      "inactiveNowMinutes": 54507,
+      "inactiveNowMinutes": 55017,
       "avgPerHour": 0
     },
     "1623600721": {
@@ -61216,15 +61220,11 @@
     "4167137507": {
       "firstSeen": "2026-10-18T17:29:59.788Z",
       "lastActiveTs": "2026-10-18T17:29:59.788Z",
-      "totalTrackedMinutes": 1880,
-      "totalInactiveMinutes": 1880,
+      "totalTrackedMinutes": 1890,
+      "totalInactiveMinutes": 1890,
       "currentStreakMinutes": 0,
       "bestStreakMinutes": 0,
       "samples": [
-        {
-          "ts": "2026-10-23T11:59:48.365Z",
-          "donated": 0
-        },
         {
           "ts": "2026-10-23T16:57:18.637Z",
           "donated": 0
@@ -61860,6 +61860,10 @@
         {
           "ts": "2026-12-05T10:19:43.641Z",
           "donated": 0
+        },
+        {
+          "ts": "2026-12-05T18:50:08.603Z",
+          "donated": 0
         }
       ],
       "deltas": {
@@ -61869,7 +61873,7 @@
         "d12h": 0
       },
       "donated": 0,
-      "inactiveNowMinutes": 68690,
+      "inactiveNowMinutes": 69200,
       "avgPerHour": 0
     },
     "4227496853": {
