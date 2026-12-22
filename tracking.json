@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-21T21:29:54.622Z",
+  "lastRun": "2026-12-22T02:50:15.581Z",
   "clanName": "DDD9",
   "memberCount": 2,
   "members": {
@@ -26167,15 +26167,11 @@
     "1523478245": {
       "firstSeen": "2026-10-28T13:53:04.463Z",
       "lastActiveTs": "2026-10-28T13:53:04.463Z",
-      "totalTrackedMinutes": 1770,
-      "totalInactiveMinutes": 1770,
+      "totalTrackedMinutes": 1780,
+      "totalInactiveMinutes": 1780,
       "currentStreakMinutes": 0,
       "bestStreakMinutes": 0,
       "samples": [
-        {
-          "ts": "2026-11-01T00:50:35.137Z",
-          "donated": 0
-        },
         {
           "ts": "2026-11-01T07:11:57.733Z",
           "donated": 0
@@ -26811,6 +26807,10 @@
         {
           "ts": "2026-12-21T21:29:54.622Z",
           "donated": 0
+        },
+        {
+          "ts": "2026-12-22T02:50:15.581Z",
+          "donated": 0
         }
       ],
       "deltas": {
@@ -26820,7 +26820,7 @@
         "d12h": 0
       },
       "donated": 0,
-      "inactiveNowMinutes": 78217,
+      "inactiveNowMinutes": 78537,
       "avgPerHour": 0
     },
     "1623600721": {
@@ -61336,15 +61336,11 @@
     "4167137507": {
       "firstSeen": "2026-10-18T17:29:59.788Z",
       "lastActiveTs": "2026-10-18T17:29:59.788Z",
-      "totalTrackedMinutes": 2350,
-      "totalInactiveMinutes": 2350,
+      "totalTrackedMinutes": 2360,
+      "totalInactiveMinutes": 2360,
       "currentStreakMinutes": 0,
       "bestStreakMinutes": 0,
       "samples": [
-        {
-          "ts": "2026-11-01T00:50:35.137Z",
-          "donated": 0
-        },
         {
           "ts": "2026-11-01T07:11:57.733Z",
           "donated": 0
@@ -61980,6 +61976,10 @@
         {
           "ts": "2026-12-21T21:29:54.622Z",
           "donated": 0
+        },
+        {
+          "ts": "2026-12-22T02:50:15.581Z",
+          "donated": 0
         }
       ],
       "deltas": {
@@ -61989,7 +61989,7 @@
         "d12h": 0
       },
       "donated": 0,
-      "inactiveNowMinutes": 92400,
+      "inactiveNowMinutes": 92720,
       "avgPerHour": 0
     },
     "4227496853": {
